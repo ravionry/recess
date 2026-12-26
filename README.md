@@ -1,6 +1,6 @@
 <div align="center">
 
-# recess.
+[![recess. — Insert coin to open the four-shot photo booth](assets/recess.svg)](https://5-minute-break.pages.dev/)
 
 **A four-shot photo booth for your five-minute break.**
 
