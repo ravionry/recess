@@ -1,41 +1,40 @@
 <div align="center">
-  <a href="https://the-pitwall.pages.dev/"><img src="https://the-pitwall.pages.dev/favicon.png" width="80" alt="The Pitwall"></a>
-  <h1>THE PITWALL.</h1>
-  <p><strong>Formula 1 race replays and telemetry in your browser.</strong></p>
-  <p><a href="https://the-pitwall.pages.dev/"><strong>Enter Pitwall ↗</strong></a> · Built by <a href="https://github.com/ravionry">ravionry</a></p>
+
+# recess.
+
+**A four-shot photo booth for your five-minute break.**
+
+[**📸 Step into the booth**](https://5-minute-break.pages.dev/) · [More at ry’s scraps](https://scraps-ni-ry.pages.dev/)
+
 </div>
 
-Where did your driver find those last two tenths? Pick a recorded session, follow two cars through the same corner, and check who braked later or got back on the throttle first.
+Grab a friend, squeeze into frame, and try to agree on a pose before the countdown ends. **recess.** brings the little rituals of a photo booth to your browser, right down to pulling the finished strip out of the printer.
 
-## Three ways to watch
+## One trip through the booth
 
-| Replay mode | What you can do |
+| | What happens |
 | --- | --- |
-| **Per lap** | Compare two drivers on the same lap number, even if they crossed the line minutes apart. |
-| **Full race** | Keep both drivers on the same session clock and watch the gap change through a pit cycle. |
-| **All racers** | See the whole field on the circuit. Select a car to follow it or jump to its next recorded pit visit. |
+| **01 · Shoot** | Set the countdown and take four photos. Blinked on the third one? Retake just that shot. |
+| **02 · Review** | Rearrange the frames, try six film looks, and apply your favorite settings to one shot or all four. |
+| **03 · Decorate** | Pick a classic strip or a 2×2 grid. Add a caption, resize stickers, or bring your own artwork. |
+| **04 · Collect** | Hit **Print**, watch the strip slide out, then drag it to the right to collect it. |
 
-## Try it with a close battle
+## Keep the outtakes, too
 
-1. Choose a season, circuit, and session, then select **Load & play**.
-2. In **Replay**, pick **All racers** and find two cars running close together. Select a map label to follow a driver.
-3. Switch to **Per lap**, choose the pair, and slow playback to **0.25×**. Loop the lap and watch the braking zone before a long straight.
-4. Open **Telemetry**. Compare speed, throttle, brake, RPM, and gear. Check whether the driver who braked later still carried more speed onto the straight.
+Save the finished print as a **PNG** or **PDF**, download individual shots, or turn all four poses into a **looping GIF**.
 
-## Around the paddock
+Photos are processed on your device. **Save to gallery** keeps a copy in the current browser. Download your favorites before clearing site data or switching devices.
 
-- **Race control** shows messages as the replay reaches them. Timing and available team radio follow the same clock.
-- **Grid** puts faces to the driver numbers. Open **More** for driver profiles and the circuit encyclopedia.
-- **Calendar** lets you browse race weekends and sync the F1 schedule.
+## Behind the booth
 
-## Under the hood
+Built with HTML, CSS, and vanilla JavaScript. Canvas handles the photo edits and print layout, and IndexedDB stores the local gallery. The live booth runs on Cloudflare Pages.
 
-Built with HTML, CSS, and JavaScript. Hosted on Cloudflare Pages.
-
-The dashboard draws on [OpenF1](https://openf1.org/) for recorded session data and [Jolpica F1](https://github.com/jolpica/jolpica-f1) for historical results and standings. The optional local connector can use [FastF1](https://github.com/theOehrly/Fast-F1) to recover missing laps.
-
-Coverage varies by session. A dashed ring marks a position estimated from lap or sector times. A dash in the timing panel means the value is unavailable.
+The six film color tables come from [M-Film](https://github.com/HNGSeries/mfilm-canon-film-simulation) via Project Vesper and are licensed under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The original profiles include work by [Andrea Volpato](https://github.com/andreavolpato/spektrafilm) and [Pat David](https://patdavid.net/).
 
 ---
 
-The Pitwall is an independent fan project and is unaffiliated with Formula 1 or the FIA.
+<div align="center">
+
+made by [ravionry](https://github.com/ravionry) · [take another five](https://5-minute-break.pages.dev/)
+
+</div>
