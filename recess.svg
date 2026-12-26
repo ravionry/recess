@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 340" width="1100" height="340">
+<defs>
+<pattern id="checks" width="54" height="54" patternUnits="userSpaceOnUse"><rect width="54" height="54" fill="#fffaf0"/><path fill="#ffedc5" d="M0 0h27v27H0zM27 27h27v27H27z"/></pattern>
+</defs>
+<rect width="1100" height="340" rx="24" fill="url(#checks)"/>
+<g stroke="#111c42" stroke-width="5" stroke-linejoin="round" stroke-linecap="round">
+<g transform="translate(53 100) rotate(-12 90 90) scale(1.8)">
+<rect x="18" y="19" width="18" height="12" rx="3" fill="#ffda26"/><rect x="8" y="26" width="84" height="54" rx="9" fill="#ff5140"/><circle cx="52" cy="53" r="21" fill="#fffaf0"/><circle cx="52" cy="53" r="13" fill="#2048e9"/><circle cx="48" cy="49" r="4" fill="white" stroke="none"/><path d="M75 36h7"/></g>
+<path transform="translate(181 34) rotate(12 50 50) scale(.8)" fill="#ffda26" d="M50 7L62 36L94 38L69 58L77 89L50 72L23 89L31 58L6 38L38 36Z"/>
+<g transform="rotate(10 935 170)">
+<rect x="873" y="27" width="140" height="302" rx="6" fill="#111c42"/><rect x="865" y="20" width="140" height="302" rx="6" fill="#fffaf0"/>
+<path fill="#99d4ff" stroke-width="2" d="M878 33h114v60H878zM878 102h114v60H878zM878 171h114v60H878zM878 240h114v60H878z"/>
+<g transform="translate(906 34) scale(.58)" fill="#ffda26"><circle cx="50" cy="50" r="41"/><path d="M38 34v12M62 34v12M27 57Q48 91 73 57" fill="none"/></g>
+<path transform="translate(906 103) scale(.58)" fill="#ff5140" d="M50 88C36 77 8 55 8 33C8 9 38 5 50 28C62 5 92 9 92 33C92 55 64 77 50 88Z"/>
+<path transform="translate(906 172) scale(.58)" fill="#ffda26" d="M47 7H79L56 41H80L27 94L39 58H17Z"/>
+<g transform="translate(893 228) scale(.84)"><rect x="8" y="31" width="84" height="37" rx="16" fill="#ff5140"/><path d="M30 49h40" stroke-width="26"/><path d="M23 51l10 -10M63 51l10 -10" stroke="white" stroke-width="3"/></g></g>
+</g>
+<g text-anchor="middle" font-family="Arial, sans-serif" font-weight="900">
+<text x="540" y="85" font-size="20" letter-spacing="6" fill="#111c42">PLAYDATE • PHOTO BOOTH</text>
+<text x="540" y="218" font-size="160" letter-spacing="-9" fill="#2048e9">recess<tspan fill="#ff5140">.</tspan></text>
+<rect x="406" y="251" width="268" height="48" rx="24" fill="#ffda26" stroke="#111c42" stroke-width="4"/>
+<text x="540" y="282" font-size="21" letter-spacing="3" fill="#111c42">INSERT COIN →</text></g></svg>
